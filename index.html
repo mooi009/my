@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>قصتنا ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#ffccd5,#ff8fab);
+    color:white;
+    overflow-x:hidden;
+    scroll-behavior:smooth;
+}
+
+/* شاشة القفل */
+#lockScreen{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:#f37b99;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    z-index:2000;
+}
+#lockScreen input{
+    padding:12px;
+    border-radius:20px;
+    border:none;
+    outline:none;
+}
+#lockScreen button{
+    margin-top:10px;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+}
+
+/* شريط علوي */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#ff4d6d;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    z-index:1000;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* الأقسام */
+.section{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding-top:90px;
+    text-align:center;
+}
+
+/* الصورة */
+img{
+    width:300px;
+    border-radius:25px;
+    box-shadow:0 0 25px rgba(255,255,255,0.8);
+}
+
+/* مربعات العداد */
+.counterContainer{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.counterBox{
+    background:white;
+    color:#ad4e5f;
+    padding:20px;
+    border-radius:25px;
+    min-width:100px;
+    box-shadow:0 0 20px rgba(255,255,255,0.7);
+    animation:pulse 1s ease-in-out;
+}
+@keyframes pulse{
+    0%{transform:scale(1);}
+    50%{transform:scale(1.08);}
+    100%{transform:scale(1);}
+}
+
+/* الرسالة */
+.messageBox{
+    background:white;
+    color:#ff4d6d;
+    padding:30px;
+    border-radius:25px;
+    width:80%;
+    max-width:500px;
+    box-shadow:0 0 25px rgba(255,255,255,0.8);
+}
+
+/* القلوب */
+.heart{
+    position:fixed;
+    top:100vh;
+    color:white;
+    animation:float 6s linear infinite;
+    pointer-events:none;
+}
+@keyframes float{
+    0%{transform:translateY(0); opacity:1;}
+    100%{transform:translateY(-120vh); opacity:0;}
+}
+</style>
+</head>
+<audio id="bgMusic" loop><source src="VideoEditor_٢٠٢٦٠٢١٣_١١٣٢٠٧.mp3"type="audio/mpeg"> </audio>
+<body>
+
+<!-- شاشة القفل -->
+<div id="lockScreen">
+    <h2>ادخل رمزنا 💗</h2>
+    <input type="password" id="password" placeholder="---">
+    <button onclick="checkPassword()">دخول</button>
+</div>
+
+<div id="mainContent" style="display:none;">
+
+<nav>
+    <a href="#photo">صورتنا</a>
+    <a href="#date">ايامنا</a>
+    <a href="#message">هديتي لك</a>
+</nav>
+
+<section id="photo" class="section">
+    <h1>my and you ❤️</h1>
+    <img src="IMG-20260213-WA0030.jpg" alt="صورتنا">
+</section>
+
+<section id="date" class="section">
+    <h2>من يوم 16 / 5 / 2025 💕</h2>
+    <div class="counterContainer">
+        <div class="counterBox">
+            <h3>الأيام</h3>
+            <p id="days">0</p>
+        </div>
+        <div class="counterBox">
+            <h3>الساعات</h3>
+            <p id="hours">0</p>
+        </div>
+        <div class="counterBox">
+            <h3>الدقائق</h3>
+            <p id="minutes">0</p>
+        </div>
+        <div class="counterBox">
+            <h3>الثواني</h3>
+            <p id="seconds">0</p>
+        </div>
+    </div>
+</section>
+
+<section id="message" class="section">
+    <div class="messageBox">
+        <h2 >💕هديتي لك</h2>
+        <p>
+        عمر
+عيد الحب هذا غير عن أي يوم لأنك أنت فيه
+أحمد الله إنك صرت جزء من حياتي وإن قلبي اختارك من بين كل الناس
+وجودك معي خلاني أحس بالأمان والطمأنينة وحب الحياة بطريقة ما قد حسيتها قبل
+أنت مو مجرد حبيبي أنت سكن قلبي وراحتي وأجمل نعمة ربي عطاني إياها
+لما أقول أحبك ما أقولها كلمة عابرة أقولها من قلب يخاف عليك ويتمناك العمر كله
+أحبك حب صادق ونظيف حب يبيك دايم بخير ودايم مبتسم
+أشتيك تعرف إنك مهم جدًا بحياتي وإن مكانك بقلبي ما يقدر ياخذه أحد
+ما أشتي أخسرك ولا أتخيل أيامي بدونك وأوعدك أكون جنبك في كل لحظة حلوة أو صعبة
+أكون سندك وراحتك وأقرب إنسان لقلبك
+في عيد الحب أدعي ربي يديمك لي ويحفظك ويجمعني فيك على خير دايم
+كل عيد حب وأنت حبيبي وسعادتي وأجمل قصة صارت بحياتي
+أحبك أكثر مما تتخيل وأكثر مما أقدر أكتب اتمنى انه تكون الهديه هذه البسيطه عجبتك احبككك قوي
+<br>
+❣️❣️❣️❣️❣️❣️❣️❣️❣️❣️
+        </p>
+    </div>
+
+    <br>
+  
+</section>
+
+</div>
+
+<script>
+
+// دخول برمز 16/5
+function checkPassword(){
+    var pass=document.getElementById("password").value;
+
+    if(pass==="16/5"){
+
+        document.getElementById("lockScreen").style.display="none";
+        document.getElementById("mainContent").style.display="block";
+
+var music=document.getElementById("bgMusic");
+
+music.play().catch(function(error){console.log("المتصفح منع التشغيل", error );
+
+
+
+
+    });
+ 
+
+    }else{
+
+        alert("الرمز غلط 💔");
+    }
+}
+
+// عداد منفصل
+var startDate=new Date("May 16, 2025 00:00:00").getTime();
+
+function updateCounter(){
+    var now=new Date().getTime();
+    var diff=now-startDate;
+
+    var totalSeconds=Math.floor(diff/1000);
+
+    var days=Math.floor(totalSeconds/(24*60*60));
+    var hours=Math.floor((totalSeconds%(24*60*60))/3600);
+    var minutes=Math.floor((totalSeconds%3600)/60);
+    var seconds=totalSeconds%60;
+
+    document.getElementById("days").innerHTML=days;
+    document.getElementById("hours").innerHTML=hours;
+    document.getElementById("minutes").innerHTML=minutes;
+    document.getElementById("seconds").innerHTML=seconds;
+}
+
+setInterval(updateCounter,1000);
+updateCounter();
+
+// قلوب
+function startHearts(){
+    setInterval(function(){
+        var heart=document.createElement("div");
+        heart.classList.add("heart");
+        heart.innerHTML="❤";
+        heart.style.left=Math.random()*100+"vw";
+        heart.style.fontSize=Math.random()*30+15+"px";
+        document.body.appendChild(heart);
+        setTimeout(()=>heart.remove(),6000);
+    },350);
+}
+
+</script>
+
+</body>
+</html>
